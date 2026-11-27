@@ -4,6 +4,11 @@
 
 All notable changes to the **iris xml2udl** extension are documented here.
 
+## 1.0.5 — 2026-11-27
+
+- Fix: no longer emit an extra blank line after the opening `{` of Method / XData bodies when the content already starts with a newline
+- Feature: add marketplace icon
+
 ## 1.0.3 — 2026-09-20
 
 - Fix: components with the same name coming from different XML files no longer share one virtual document tab — the document identity now includes the source file
