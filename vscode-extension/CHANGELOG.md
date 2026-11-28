@@ -4,6 +4,10 @@
 
 All notable changes to the **iris xml2udl** extension are documented here.
 
+## 1.0.6 — 2026-11-28
+
+- Change: use the new 256×256 marketplace icon
+
 ## 1.0.5 — 2026-11-27
 
 - Fix: no longer emit an extra blank line after the opening `{` of Method / XData bodies when the content already starts with a newline

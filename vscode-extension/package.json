@@ -2,9 +2,9 @@
   "name": "xml2udl",
   "displayName": "iris xml2udl",
   "description": "Parse InterSystems IRIS XML export files and preview as UDL (Universal Definition Language) format with syntax highlighting",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "publisher": "CryzeZz",
-  "icon": "media/icon-marketplace.png",
+  "icon": "media/iris-xml2udl@256.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/CryzeZz/iris-xml2udl.git"
